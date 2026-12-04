@@ -1,12 +1,11 @@
 {
   "redirects": [
-    { "source": "/gestión-climática", "destination": "/servicios/gestion-climatica", "permanent": true },
+    { "source": "/gesti%C3%B3n-clim%C3%A1tica", "destination": "/servicios/gestion-climatica", "permanent": true },
     { "source": "/gestion-climatica", "destination": "/servicios/gestion-climatica", "permanent": true },
-    { "source": "/psicología-ambiental", "destination": "/servicios/psicologia-ambiental", "permanent": true },
+    { "source": "/psicolog%C3%ADa-ambiental", "destination": "/servicios/psicologia-ambiental", "permanent": true },
     { "source": "/psicologia-ambiental", "destination": "/servicios/psicologia-ambiental", "permanent": true },
     { "source": "/tecnologia-para-la-naturaleza", "destination": "/servicios/carbonbox", "permanent": true },
-    { "source": "/tecnología-para-la-naturaleza", "destination": "/servicios/carbonbox", "permanent": true },
-    { "source": "/curso-de-psicología-ambiental", "destination": "/curso-psicologia-ambiental", "permanent": true },
+    { "source": "/curso-de-psicolog%C3%ADa-ambiental", "destination": "/curso-psicologia-ambiental", "permanent": true },
     { "source": "/curso-de-psicologia-ambiental", "destination": "/curso-psicologia-ambiental", "permanent": true },
     { "source": "/about-6", "destination": "/nosotros", "permanent": true },
     { "source": "/inicio", "destination": "/", "permanent": true }

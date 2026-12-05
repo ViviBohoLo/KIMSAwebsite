@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { getLangFromUrl } from '../i18n/utils';
+import { getLangFromUrl, getLocalizedPath } from '../i18n/utils';
 
 interface Props {
   title?: string;
@@ -8,11 +8,25 @@ interface Props {
 }
 const lang = getLangFromUrl(Astro.url);
 const {
-  title = lang === 'en' ? 'KIMSA · Climate · Conservation · Development' : 'KIMSA · Clima · Conservación · Desarrollo',
+  title = lang === 'en' ? 'KIMSA · Climate change consultancy in Latin America' : 'KIMSA · Consultoría en cambio climático en América Latina',
   description = lang === 'en'
     ? 'KIMSA is a Latin American climate consultancy. We design solutions so nature and people can talk to each other again — no encyclopedias.'
     : 'KIMSA es una consultora climática latinoamericana. Diseñamos soluciones para que la naturaleza y las personas vuelvan a hablarse — sin hacer enciclopedias.',
 } = Astro.props;
+
+// URLs absolutas para canonical + hreflang (SEO).
+// Normaliza la barra final: raíz '/' se queda, el resto sin barra final,
+// para coincidir con el sitemap y no dar señales contradictorias a Google.
+const siteBase = (Astro.site?.href ?? 'https://www.kimsa.co/').replace(/\/$/, '');
+const norm = (p: string) => (p === '/' ? '/' : p.replace(/\/$/, ''));
+const esPath = norm(getLocalizedPath(Astro.url.pathname, 'es'));
+const enPath = norm(getLocalizedPath(Astro.url.pathname, 'en'));
+const esUrl = `${siteBase}${esPath}`;
+const enUrl = `${siteBase}${enPath}`;
+const canonical = lang === 'en' ? enUrl : esUrl;
+const ogLocale = lang === 'en' ? 'en_US' : 'es_CO';
+const ogLocaleAlt = lang === 'en' ? 'es_CO' : 'en_US';
+const ogImage = `${siteBase}/assets/kimsa-logo-full.png`;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -25,12 +39,28 @@ const {
     <title>{title}</title>
     <meta name="description" content={description} />
 
+    <!-- Canonical + alternativas de idioma (hreflang ES↔EN). -->
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="es" href={esUrl} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="x-default" href={esUrl} />
+
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KIMSA" />
+    <meta property="og:url" content={canonical} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content="/assets/kimsa-logo-full.png" />
-    <meta property="og:locale" content="es_CO" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:locale" content={ogLocale} />
+    <meta property="og:locale:alternate" content={ogLocaleAlt} />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
     <meta name="theme-color" content="#1f4d3a" />
   </head>
   <body>

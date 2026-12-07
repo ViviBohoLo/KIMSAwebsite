@@ -27,6 +27,52 @@ const canonical = lang === 'en' ? enUrl : esUrl;
 const ogLocale = lang === 'en' ? 'en_US' : 'es_CO';
 const ogLocaleAlt = lang === 'en' ? 'es_CO' : 'en_US';
 const ogImage = `${siteBase}/assets/kimsa-logo-full.png`;
+
+// Datos estructurados (JSON-LD) solo en la Home: Organization refuerza la
+// entidad de marca "KIMSA" ante Google (meta: posición #1 para "kimsa") y
+// WebSite declara el sitio y su idioma. Las redes = sameAs (mismas URLs que
+// el footer). Se emite una sola vez, en la portada ES y EN.
+const isHome =
+  Astro.url.pathname === '/' ||
+  Astro.url.pathname === '/en' ||
+  Astro.url.pathname === '/en/';
+const orgDescription =
+  lang === 'en'
+    ? 'Latin American climate consultancy founded in Bogotá in 2017. Climate management (NDCs, MRV, GHG inventories), environmental psychology and CarbonBox for governments, international cooperation and companies.'
+    : 'Consultora climática latinoamericana fundada en Bogotá en 2017. Gestión climática (NDC, MRV, inventarios GEI), psicología ambiental y CarbonBox para gobiernos, cooperación internacional y empresas.';
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${siteBase}/#organization`,
+      name: 'KIMSA',
+      alternateName: 'KIMSA · Clima, Conservación y Desarrollo',
+      url: `${siteBase}/`,
+      logo: ogImage,
+      image: ogImage,
+      description: orgDescription,
+      foundingDate: '2017',
+      foundingLocation: 'Bogotá, Colombia',
+      email: 'info@kimsa.co',
+      areaServed: 'Latin America',
+      sameAs: [
+        'https://www.linkedin.com/company/kimsa-co/',
+        'https://www.instagram.com/kimsacolombia/',
+        'https://www.facebook.com/profile.php?id=100087469351544',
+        'https://www.youtube.com/@kimsa-climaconservacionyde5537',
+      ],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${siteBase}/#website`,
+      url: `${siteBase}/`,
+      name: 'KIMSA',
+      inLanguage: lang === 'en' ? 'en' : 'es',
+      publisher: { '@id': `${siteBase}/#organization` },
+    },
+  ],
+};
 ---
 <!doctype html>
 <html lang={lang}>
@@ -60,6 +106,8 @@ const ogImage = `${siteBase}/assets/kimsa-logo-full.png`;
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
+
+    {isHome && <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />}
 
     <meta name="theme-color" content="#1f4d3a" />
   </head>

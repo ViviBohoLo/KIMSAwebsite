@@ -214,7 +214,7 @@ const whatsapp = CONTACT.hqs[0].whatsapp;
     <div class="gc-featured container reveal">
       {destacados.map((d) => (
         <article class="gc-feat" data-project={d.slugs[0]} tabindex="0" role="button" aria-label={`View ${d.title}`}>
-          <div class="gc-feat__media">{d.image && <img src={d.image} alt="" loading="lazy" /></div>
+          <div class="gc-feat__media">{d.image && <img src={d.image} alt="" loading="lazy" />}</div>
           <div class="gc-feat__body">
             <div class="gc-feat__top">
               <span class="gc-feat__meta">{d.meta}</span>

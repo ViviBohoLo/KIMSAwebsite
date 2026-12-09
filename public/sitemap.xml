@@ -1,23 +1,163 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.kimsa.co/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.kimsa.co/servicios/gestion-climatica</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.kimsa.co/servicios/psicologia-ambiental</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.kimsa.co/servicios/carbonbox</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.kimsa.co/proyectos</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.kimsa.co/publicaciones</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.kimsa.co/nosotros</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.kimsa.co/clientes</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.kimsa.co/curso-psicologia-ambiental</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.kimsa.co/contacto</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.kimsa.co/en/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.kimsa.co/en/servicios/gestion-climatica</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.kimsa.co/en/servicios/psicologia-ambiental</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.kimsa.co/en/servicios/carbonbox</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.kimsa.co/en/proyectos</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.kimsa.co/en/publicaciones</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.kimsa.co/en/nosotros</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.kimsa.co/en/clientes</loc><lastmod>2026-12-04</lastmod><priority>0.5</priority></url>
-  <url><loc>https://www.kimsa.co/en/curso-psicologia-ambiental</loc><lastmod>2026-12-04</lastmod><priority>0.5</priority></url>
-  <url><loc>https://www.kimsa.co/en/contacto</loc><lastmod>2026-12-04</lastmod><priority>0.5</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.kimsa.co/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/servicios/gestion-climatica</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/servicios/gestion-climatica"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/servicios/gestion-climatica"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/servicios/gestion-climatica"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/servicios/psicologia-ambiental</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/servicios/psicologia-ambiental"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/servicios/psicologia-ambiental"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/servicios/psicologia-ambiental"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/servicios/carbonbox</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/servicios/carbonbox"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/servicios/carbonbox"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/servicios/carbonbox"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/proyectos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/proyectos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/proyectos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/proyectos"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/publicaciones</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/publicaciones"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/publicaciones"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/publicaciones"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/nosotros</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/nosotros"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/nosotros"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/nosotros"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/clientes</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/clientes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/clientes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/clientes"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/curso-psicologia-ambiental</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/curso-psicologia-ambiental"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/curso-psicologia-ambiental"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/curso-psicologia-ambiental"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/contacto</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/contacto"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/contacto"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/en</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/en/servicios/gestion-climatica</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/servicios/gestion-climatica"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/servicios/gestion-climatica"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/servicios/gestion-climatica"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/en/servicios/psicologia-ambiental</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/servicios/psicologia-ambiental"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/servicios/psicologia-ambiental"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/servicios/psicologia-ambiental"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/en/servicios/carbonbox</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/servicios/carbonbox"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/servicios/carbonbox"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/servicios/carbonbox"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/en/proyectos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/proyectos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/proyectos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/proyectos"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/en/publicaciones</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/publicaciones"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/publicaciones"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/publicaciones"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/en/nosotros</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/nosotros"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/nosotros"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/nosotros"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/en/clientes</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/clientes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/clientes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/clientes"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/en/curso-psicologia-ambiental</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/curso-psicologia-ambiental"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/curso-psicologia-ambiental"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/curso-psicologia-ambiental"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.kimsa.co/en/contacto</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kimsa.co/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kimsa.co/en/contacto"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kimsa.co/contacto"/>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.5</priority>
+  </url>
 </urlset>

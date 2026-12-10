@@ -13,55 +13,55 @@ import { getCarbonBoxPosts, CARBONBOX_BLOG_URL, CARBONBOX_ACADEMY_URL } from '..
 const stats = [
   { n: '50+', l: 'clientes satisfechos' },
   { n: '13.000+', l: 'toneladas de gases de efecto invernadero gestionadas' },
-  { n: '6', l: 'sectores de la economa abordados' },
-  { n: '500+', l: 'colaboradores capacitados en descarbonizacin' },
+  { n: '6', l: 'sectores de la economía abordados' },
+  { n: '500+', l: 'colaboradores capacitados en descarbonización' },
 ];
 
 const areas = [
   { t: 'Huella organizacional', d: 'Inventario de GEI de alcances 1, 2 y 3 bajo ISO 14064-1 y GHG Protocol, de una sede o de varias.', fg: 'var(--kimsa-plum)', bg: 'var(--kimsa-tint-plum)' },
-  { t: 'Huella de eventos', d: 'Congresos, festivales y eventos masivos, con anlisis de ciclo de vida.', fg: 'var(--kimsa-terracotta)', bg: 'var(--kimsa-tint-terracotta)' },
-  { t: 'Huella de producto', d: 'Estimamos las emisiones con anlisis de ciclo de vida (ACV) bajo ISO 14067 y 14040/44.', fg: 'var(--kimsa-gold)', bg: 'var(--kimsa-tint-gold)' },
-  { t: 'Reduccin y descarbonizacin', d: 'Escenarios de mitigacin, proyecciones, metas y ruta a la carbono neutralidad. La capacitacin de su equipo va incluida en los planes.', fg: 'var(--kimsa-forest)', bg: 'var(--kimsa-tint-forest)' },
+  { t: 'Huella de eventos', d: 'Congresos, festivales y eventos masivos, con análisis de ciclo de vida.', fg: 'var(--kimsa-terracotta)', bg: 'var(--kimsa-tint-terracotta)' },
+  { t: 'Huella de producto', d: 'Estimamos las emisiones con análisis de ciclo de vida (ACV) bajo ISO 14067 y 14040/44.', fg: 'var(--kimsa-gold)', bg: 'var(--kimsa-tint-gold)' },
+  { t: 'Reducción y descarbonización', d: 'Escenarios de mitigación, proyecciones, metas y ruta a la carbono neutralidad. La capacitación de su equipo va incluida en los planes.', fg: 'var(--kimsa-forest)', bg: 'var(--kimsa-tint-forest)' },
 ];
 
 // Elementos del servicio: no son pasos en secuencia sino las piezas que
-// incluye la suscripcin, por eso van sin numeracin.
+// incluye la suscripción, por eso van sin numeración.
 const elementos = [
-  { t: 'Diagnstico y propuesta', d: 'Suscripcin anual con precios estandarizados segn sector, tamao y plan.', c: 'var(--kimsa-plum)' },
-  { t: 'Captura de datos y clculo', d: 'Automatizamos la recopilacin y la carga de datos, con factores de emisin locales.', c: 'var(--kimsa-terracotta)' },
-  { t: 'Reporte y tablero de datos', d: 'Analice sus resultados y genere un reporte automtico.', c: 'var(--kimsa-gold)' },
-  { t: 'Plan de reduccin', d: 'Plan de reduccin o de descarbonizacin y preparacin de auditoras con terceros.', c: 'var(--kimsa-forest)' },
+  { t: 'Diagnóstico y propuesta', d: 'Suscripción anual con precios estandarizados según sector, tamaño y plan.', c: 'var(--kimsa-plum)' },
+  { t: 'Captura de datos y cálculo', d: 'Automatizamos la recopilación y la carga de datos, con factores de emisión locales.', c: 'var(--kimsa-terracotta)' },
+  { t: 'Reporte y tablero de datos', d: 'Analice sus resultados y genere un reporte automático.', c: 'var(--kimsa-gold)' },
+  { t: 'Plan de reducción', d: 'Plan de reducción o de descarbonización y preparación de auditorías con terceros.', c: 'var(--kimsa-forest)' },
 ];
 
 const planes = [
-  { t: 'Esencial', d: 'Autogestin en la plataforma.' },
-  { t: 'Pro', d: 'Experto dedicado y revisin de datos.' },
-  { t: 'Experto', d: 'Preparacin para la verificacin externa.' },
+  { t: 'Esencial', d: 'Autogestión en la plataforma.' },
+  { t: 'Pro', d: 'Experto dedicado y revisión de datos.' },
+  { t: 'Experto', d: 'Preparación para la verificación externa.' },
 ];
 
 const perfiles = [
-  { t: 'Le exigen la huella', d: 'Empresas a las que un cliente o una licitacin les pide su huella de carbono.' },
-  { t: 'Reportan a su casa matriz', d: 'Filiales que deben entregar su inventario de emisiones a la compaa matriz, como Parker.' },
+  { t: 'Le exigen la huella', d: 'Empresas a las que un cliente o una licitación les pide su huella de carbono.' },
+  { t: 'Reportan a su casa matriz', d: 'Filiales que deben entregar su inventario de emisiones a la compañía matriz, como Parker.' },
   { t: 'Organizan eventos', d: 'Organizadores de eventos y recintos, como BTC Americas o el Hotel Waya.' },
 ];
-const sectores = ['Salud', 'Alimentos', 'Energa', 'Educacin', 'Sector pblico', 'Eventos'];
+const sectores = ['Salud', 'Alimentos', 'Energía', 'Educación', 'Sector público', 'Eventos'];
 
 const diferenciales = [
-  { t: 'Software y experto en una sola suscripcin', c: 'var(--kimsa-plum)' },
-  { t: 'Factores de emisin locales, no genricos del IPCC', c: 'var(--kimsa-terracotta)' },
-  { t: 'En espaol y pensado para Latinoamrica', c: 'var(--kimsa-gold)' },
-  { t: 'Respaldo tcnico de KIMSA desde 2017', c: 'var(--kimsa-forest)' },
+  { t: 'Software y experto en una sola suscripción', c: 'var(--kimsa-plum)' },
+  { t: 'Factores de emisión locales, no genéricos del IPCC', c: 'var(--kimsa-terracotta)' },
+  { t: 'En español y pensado para Latinoamérica', c: 'var(--kimsa-gold)' },
+  { t: 'Respaldo técnico de KIMSA desde 2017', c: 'var(--kimsa-forest)' },
 ];
 
 const refs = projectsByArea('carbonbox');
 
-// ltimos artculos de carbonbox.app/blog, trados en tiempo de build (ver
-// src/lib/carbonboxBlog.ts). Si el fetch falla o su HTML cambi de forma
-// inesperada, carbonboxPosts queda vaco y la grilla simplemente no se
-// renderiza  nunca debe romper el build de este sitio.
+// Últimos artículos de carbonbox.app/blog, traídos en tiempo de build (ver
+// src/lib/carbonboxBlog.ts). Si el fetch falla o su HTML cambió de forma
+// inesperada, carbonboxPosts queda vacío y la grilla simplemente no se
+// renderiza — nunca debe romper el build de este sitio.
 const carbonboxPosts = await getCarbonBoxPosts(3);
 ---
-<Base title="CarbonBox  Tecnologa para la naturaleza  KIMSA" description="CarbonBox digitaliza la gestin ambiental para empresas y organizaciones: mide, reduce y gestiona tu huella de carbono.">
+<Base title="CarbonBox · Tecnología para la naturaleza · KIMSA" description="CarbonBox digitaliza la gestión ambiental para empresas y organizaciones: mide, reduce y gestiona tu huella de carbono.">
   <ServiceHero
     crumb="CarbonBox"
     titleMain="Carbon"
@@ -69,10 +69,10 @@ const carbonboxPosts = await getCarbonBoxPosts(3);
     joined
     emColor="#1620a4"
     logo="/assets/carbonbox-logo-t.png"
-    lead="Plataforma de huella de carbono para empresas en Latinoamrica que buscan descarbonizar sus cadenas productivas."
+    lead="Plataforma de huella de carbono para empresas en Latinoamérica que buscan descarbonizar sus cadenas productivas."
     photo="/assets/projects/carbonbox-platform.jpg"
     photoTint="dusk"
-    photoLabel="plataforma CarbonBox  panel de medicin de huella"
+    photoLabel="plataforma CarbonBox · panel de medición de huella"
     ctaHref="https://www.carbonbox.app"
   />
 
@@ -82,12 +82,12 @@ const carbonboxPosts = await getCarbonBoxPosts(3);
   <section class="section" style="background:var(--kimsa-cream)">
     <div class="svc-head container">
       <div class="reveal svc-head-left">
-        <span class="side-tag">Qu hacemos</span>
-        <h2 class="h2">Lo que medimos y <em style="font-style:italic;font-weight:400;color:var(--kimsa-plum)">cmo lo reducimos.</em></h2>
+        <span class="side-tag">Qué hacemos</span>
+        <h2 class="h2">Lo que medimos y <em style="font-style:italic;font-weight:400;color:var(--kimsa-plum)">cómo lo reducimos.</em></h2>
       </div>
       <p class="lead reveal">
-        CarbonBox rene en un solo lugar la medicin, la reduccin y el reporte de su
-        impacto ambiental, con acompaamiento experto.
+        CarbonBox reúne en un solo lugar la medición, la reducción y el reporte de su
+        impacto ambiental, con acompañamiento experto.
       </p>
     </div>
     <div class="svc-cards container reveal">
@@ -97,12 +97,12 @@ const carbonboxPosts = await getCarbonBoxPosts(3);
     </div>
   </section>
 
-  <!-- Cmo funciona: elementos de la suscripcin + planes -->
+  <!-- Cómo funciona: elementos de la suscripción + planes -->
   <section class="section" style="background:var(--kimsa-bone)">
     <div class="container">
       <div class="svc-head-left reveal" style="margin-bottom:40px">
-        <span class="side-tag">Cmo funciona</span>
-        <h2 class="h2" style="margin:0">Todo en una sola <em style="font-style:italic;font-weight:400;color:var(--kimsa-plum)">suscripcin.</em></h2>
+        <span class="side-tag">Cómo funciona</span>
+        <h2 class="h2" style="margin:0">Todo en una sola <em style="font-style:italic;font-weight:400;color:var(--kimsa-plum)">suscripción.</em></h2>
       </div>
       <div class="elems reveal">
         {elementos.map((e) => (
@@ -127,17 +127,17 @@ const carbonboxPosts = await getCarbonBoxPosts(3);
 
       <p class="cb-note reveal">
         <strong>CarbonBox no certifica:</strong> preparamos su inventario y a su equipo para la
-        verificacin por un organismo acreditado.
+        verificación por un organismo acreditado.
       </p>
     </div>
   </section>
 
-  <!-- Para quin -->
+  <!-- Para quién -->
   <section class="section" style="background:var(--kimsa-cream)">
     <div class="container">
       <div class="svc-head-left reveal" style="margin-bottom:40px">
-        <span class="side-tag">Para quin</span>
-        <h2 class="h2" style="margin:0">Es CarbonBox <em style="font-style:italic;font-weight:400;color:var(--kimsa-plum)">para usted?</em></h2>
+        <span class="side-tag">Para quién</span>
+        <h2 class="h2" style="margin:0">¿Es CarbonBox <em style="font-style:italic;font-weight:400;color:var(--kimsa-plum)">para usted?</em></h2>
       </div>
       <div class="profiles reveal">
         {perfiles.map((pf) => (
@@ -156,12 +156,12 @@ const carbonboxPosts = await getCarbonBoxPosts(3);
     </div>
   </section>
 
-  <!-- Por qu CarbonBox -->
+  <!-- Por qué CarbonBox -->
   <section class="section" style="background:var(--kimsa-bone)">
     <div class="container">
       <div class="svc-head-left reveal" style="margin-bottom:40px">
-        <span class="side-tag">Por qu CarbonBox</span>
-        <h2 class="h2" style="margin:0">Ni solo consultora, <em style="font-style:italic;font-weight:400;color:var(--kimsa-plum)">ni solo software.</em></h2>
+        <span class="side-tag">Por qué CarbonBox</span>
+        <h2 class="h2" style="margin:0">Ni solo consultoría, <em style="font-style:italic;font-weight:400;color:var(--kimsa-plum)">ni solo software.</em></h2>
       </div>
       <div class="diffs reveal">
         {diferenciales.map((df) => (
@@ -179,14 +179,14 @@ const carbonboxPosts = await getCarbonBoxPosts(3);
     <div class="container">
       <div class="svc-head-left reveal" style="margin-bottom:20px">
         <span class="side-tag">Referencias</span>
-        <h2 class="h2" style="margin:0">CarbonBox en <em style="font-style:italic;font-weight:400;color:var(--kimsa-plum)">accin.</em></h2>
+        <h2 class="h2" style="margin:0">CarbonBox en <em style="font-style:italic;font-weight:400;color:var(--kimsa-plum)">acción.</em></h2>
       </div>
       <p class="lead reveal" style="margin-bottom:40px">Haga clic en el proyecto para ver el detalle completo.</p>
       <ProjectsCarousel projects={refs} id="pc-carbon" />
     </div>
   </section>
 
-  <!-- Blog + CarbonBox Academy: los artculos se sincronizan solos desde
+  <!-- Blog + CarbonBox Academy: los artículos se sincronizan solos desde
        carbonbox.app/blog en cada build (ver src/lib/carbonboxBlog.ts). -->
   <section class="section" id="blog" style="background:var(--kimsa-bone)">
     <div class="container">
@@ -194,7 +194,7 @@ const carbonboxPosts = await getCarbonBoxPosts(3);
         <span class="side-tag">Blog</span>
         <h2 class="h2" style="margin:0">Ideas y ciencia para <em style="font-style:italic;font-weight:400;color:var(--kimsa-plum)">descarbonizar.</em></h2>
       </div>
-      <p class="lead reveal" style="margin-bottom:40px">Artculos del equipo de CarbonBox sobre huella de carbono, normativa y estrategia de sostenibilidad.</p>
+      <p class="lead reveal" style="margin-bottom:40px">Artículos del equipo de CarbonBox sobre huella de carbono, normativa y estrategia de sostenibilidad.</p>
 
       {carbonboxPosts.length > 0 && (
         <div class="cb-blog-grid reveal">
@@ -213,27 +213,27 @@ const carbonboxPosts = await getCarbonBoxPosts(3);
       )}
 
       <p class="cb-blog-more reveal">
-        <a href={CARBONBOX_BLOG_URL} target="_blank" rel="noopener noreferrer">Ver todos los artculos en carbonbox.app/blog </a>
+        <a href={CARBONBOX_BLOG_URL} target="_blank" rel="noopener noreferrer">Ver todos los artículos en carbonbox.app/blog →</a>
       </p>
 
       <div class="cb-academy reveal">
         <div class="cb-academy__text">
           <span class="side-tag">CarbonBox Academy</span>
-          <p>Guas, webinars y masterclasses gratuitas para gestionar tu huella de carbono de forma autnoma.</p>
+          <p>Guías, webinars y masterclasses gratuitas para gestionar tu huella de carbono de forma autónoma.</p>
         </div>
         <Button variant="primary" size="md" href={CARBONBOX_ACADEMY_URL} target="_blank" rel="noopener noreferrer">
-          Ir a CarbonBox Academy 
+          Ir a CarbonBox Academy →
         </Button>
       </div>
     </div>
   </section>
 
-  <!-- Cierre: ltima invitacin a contactar -->
+  <!-- Cierre: última invitación a contactar -->
   <section class="section cb-close">
     <div class="container cb-close__inner reveal">
-      <h2 class="h2 cb-close__title">Le pidieron su huella de carbono?</h2>
-      <p class="cb-close__lead">Le decimos en una llamada qu alcance necesita y cunto cuesta.</p>
-      <Button variant="cream" size="lg" href="/contacto">Agendar con un experto </Button>
+      <h2 class="h2 cb-close__title">¿Le pidieron su huella de carbono?</h2>
+      <p class="cb-close__lead">Le decimos en una llamada qué alcance necesita y cuánto cuesta.</p>
+      <Button variant="cream" size="lg" href="/contacto">Agendar con un experto →</Button>
       <p class="cb-close__note">Respuesta en menos de 48 horas.</p>
     </div>
   </section>

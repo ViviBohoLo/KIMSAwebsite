@@ -110,6 +110,14 @@ const structuredData = {
     {isHome && <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />}
 
     <meta name="theme-color" content="#1f4d3a" />
+    <!-- Google tag (gtag.js) - GA4 -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-HMVCEV9PX2"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HMVCEV9PX2');
+    </script>
   </head>
   <body>
     <!--

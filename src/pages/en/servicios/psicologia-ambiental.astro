@@ -6,6 +6,7 @@ import StatBand from '../../../components/sections/StatBand.astro';
 import NumberedCard from '../../../components/surfaces/NumberedCard.astro';
 import ProjectsCarousel from '../../../components/sections/ProjectsCarousel.astro';
 import ProjectModal from '../../../components/sections/ProjectModal.astro';
+import CourseCTA from '../../../components/sections/CourseCTA.astro';
 import { projectsByArea } from '../../../data/site';
 const refs = projectsByArea('psicologia');
 
@@ -65,6 +66,11 @@ const herramientas = [
         At KIMSA we integrate environmental psychology tools to facilitate collective
         change processes, connect people with nature, and generate sustainable
         actions with deep meaning.
+      </p>
+      <p class="lead" style="margin-top:20px">
+        Want to go deeper? Watch our free, recorded
+        <a class="inline-course" href="/en/curso-psicologia-ambiental">environmental psychology course</a>
+        online.
       </p>
     </div>
   </section>
@@ -129,12 +135,16 @@ const herramientas = [
     </div>
   </section>
 
+  <CourseCTA />
+
   <Footer />
   <ProjectModal />
 </Base>
 
 <style>
   .narrow { max-width: 820px; }
+  .inline-course { color: var(--kimsa-terracotta); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+  .inline-course:hover { color: var(--kimsa-coral); }
   .svc-tag-head { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: 48px; }
   .svc-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .caps { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 48px; max-width: 980px; }
